@@ -2,8 +2,8 @@
 
 ##Treinamentos da TRENDnet Brasil
 
-Aqui você encontra descrição do Portfolio TRENDnet disponível no Brasil, além de orientação para projetos envolvendo produtos TRENDnet.
+Aqui você encontra informações para treinamento técnico e comercial, incluindo a descrição do Portfolio TRENDnet disponível no Brasil, além de orientação para projetos envolvendo produtos TRENDnet.
 
-Visite [trend.net.br](http://trend.net.br/) a página da TRENDnet Brasil para mais detalhes sobre os produtos.
+Conheça [trend.net.br](http://trend.net.br/), o site da TRENDnet Brasil, onde você encontra informações sobre Chaveadores KVM, Câmeras IP, Network Storage, Roteadores Internet, Switches, Conversores de Fibra Ótica, Modems, além de dispositivos USB, Gigabit Ethernet, Power over Ethernet e muito mais.
 
 Time TRENDnet Brasil
