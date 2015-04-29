@@ -1,4 +1,4 @@
-![TRENDnet](http://i.imgur.com/wkanl1G.jpg)
+![TRENDnet](http://i.imgur.com/kWCi3rM.gif)
 
 ##Treinamentos da TRENDnet Brasil!
 
