@@ -1,6 +1,6 @@
 ![TRENDnet](http://i.imgur.com/kWCi3rM.gif)
 
-##Treinamentos da TRENDnet Brasil!
+##Treinamentos da TRENDnet Brasil
 
 Aqui você encontra descrição do Portfolio TRENDnet disponível no Brasil, além de orientação para projetos envolvendo produtos TRENDnet.
 
