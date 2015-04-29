@@ -1,4 +1,6 @@
-Bemvindo aos Treinamentos da TRENDnet Brasil!
+![TRENDnet](http://i.imgur.com/wkanl1G.jpg)
+
+##Treinamentos da TRENDnet Brasil!
 
 Aqui você encontra descrição do Portfolio TRENDnet disponível no Brasil, além de orientação para projetos envolvendo produtos TRENDnet.
 
